@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "Vigil EditPro",
+  "short_name": "EditPro",
+  "description": "Trình dựng video chạy 100% trên máy bạn bằng GPU (WebGPU) và AI cục bộ — không tải video lên máy chủ.",
+  "lang": "vi",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "orientation": "any",
+  "background_color": "#0B0D0F",
+  "theme_color": "#0B0D0F",
+  "categories": ["photo", "productivity", "multimedia"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
